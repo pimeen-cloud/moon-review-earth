@@ -1,6 +1,6 @@
-"""The Moon reviews Earth, one line, written for make.fun."""
+"""The Moon rates Earth, one dry line of its own."""
 
-LINE = "Earth: great oceans, terrible neighbours, and I get blamed for the tides."
+LINE = "Earth: lovely blue marble, noisy tenants, and I never signed up for the night shifts."
 
 assert len(LINE) <= 140
 
