@@ -1,20 +1,8 @@
-"""The Moon's Review of Earth: one line, at most 140 characters.
+"""The Moon reviews Earth, one line, written for make.fun."""
 
-Entry for make.fun.
-"""
+LINE = "Earth: great oceans, terrible neighbours, and I get blamed for the tides."
 
-LINE = (
-    "Four billion years pulling your tides, and the one species that "
-    "finally stared back left footprints, floodlit the coast, and "
-    "ghosted me."
-)
-
-
-def main() -> None:
-    """Print the one line, nothing else."""
-    assert len(LINE) <= 140, len(LINE)
-    print(LINE)
-
+assert len(LINE) <= 140
 
 if __name__ == "__main__":
-    main()
+    print(LINE)
